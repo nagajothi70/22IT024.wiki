@@ -26,7 +26,7 @@ Welcome to the 22IT024 wiki!
 ***
 
 
-STEP 3: github account creation
+STEP 3: github account creation (Username: nagajothi70)
 
 
 ***
@@ -36,7 +36,7 @@ STEP 3: github account creation
 
 
 ***
-STEP 4: docker desktop account creation
+STEP 4: docker desktop account creation(Username: nagajothi70)
 
 
 ***
@@ -45,3 +45,6 @@ STEP 4: docker desktop account creation
 ![image](https://github.com/user-attachments/assets/8afdaa93-ff09-46b9-9369-88e519bc02cf)
 
 ***
+
+
+STEP 5 : 
