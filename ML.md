@@ -69,3 +69,12 @@ STEP 5 : Created file and added into git folder and used three main commands( ad
 
 ![image](https://github.com/user-attachments/assets/d526f947-0ae0-4a7d-9716-235b88f539cf)
 
+
+***
+
+
+![image](https://github.com/user-attachments/assets/e70c904d-5f02-414d-9d58-d2c1202f2b92)
+
+
+***
+
