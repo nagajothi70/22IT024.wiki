@@ -47,7 +47,7 @@ STEP 4: docker desktop account creation(Username: nagajothi70)
 ***
 
 
-STEP 5 : 
+STEP 5 : Created file and added into git folder and used three main commands( add, commit , push)
 
 ![image](https://github.com/user-attachments/assets/ddc73a49-2d56-40b7-afe2-aba9d3c58221)
 
