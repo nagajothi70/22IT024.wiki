@@ -32,6 +32,7 @@ STEP 3: github account creation
 ***
 
 
+![image](https://github.com/user-attachments/assets/99033e3d-e63e-4104-b635-abfd5ea5b9a3)
 
 
 ***
